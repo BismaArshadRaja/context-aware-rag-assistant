@@ -1,0 +1,9 @@
+question,faithfulness,context_precision,context_recall,answer_relevancy
+What is the semester fee for BS Computer Scie...,1.0,0.778,0.933,0.778
+What is the contact email for scholarship que...,0.625,0.625,0.857,0.625
+When do classes begin for the 2024 admission ...,0.833,0.556,0.833,0.222
+What percentage of fee waiver do students sco...,1.0,0.667,1.0,0.5
+What is the admission processing fee at VU?...,0.692,0.75,0.8,0.75
+What is the total credit hours and maximum du...,0.821,0.733,0.8,0.8
+What are the requirements for scholarship ren...,0.893,0.667,1.0,0.222
+Does VU offer evening classes or weekend prog...,0.875,0.5,0.889,0.0

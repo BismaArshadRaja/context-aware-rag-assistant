@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is the semester fee for BS Computer Science?",
+    "answer": "Rs. 12,500 per semester for Pakistani students.",
+    "contexts": [
+      "s within 7 days of provisional admission. Required documents include: original Matric certificate, original Intermediate certificate, CNIC copy, and 4 passport photos.\nPROGRAM FEES\nThe semester fee for BS Computer Science is Rs. 12,500 per semester for Pakistani students. BS Business Administration costs Rs. 11,000 per semester. The BS Mathematics program costs Rs. 10,500 per semester. There is an additional technology fee of Rs. 500 per semester for all students. International students pay doub",
+      " a family income certificate from a government-issued authority. The financial aid covers up to 70% of the semester fee. A maximum of 500 seats are available for need-based aid per academic year.\nHAFIZ-E-QURAN SCHOLARSHIP\nStudents who are Hafiz-e-Quran (have memorized the Holy Quran) receive a 100% fee waiver for the entire degree program. They must submit an attested certificate from a recognized Islamic institution as proof.\nSPORTS SCHOLARSHIP\nStudents who have represented their district, prov",
+      "VIRTUAL UNIVERSITY OF PAKISTAN - SCHOLARSHIP AND FINANCIAL AID POLICY 2024\nMERIT SCHOLARSHIPS\nVU offers merit-based scholarships to deserving students. Students who have scored 80% or above in their Intermediate examination are eligible for a 25% fee waiver on their semester fee. Students scoring 90% or above receive a 50% fee waiver. The top 3 students in each program at the end of every academic year receive a full fee scholarship for the next semester.\nTo apply for a merit scholarship, studen"
+    ],
+    "ground_truth": "The semester fee for BS Computer Science is Rs. 12,500 per semester plus Rs. 500 technology fee."
+  },
+  {
+    "question": "What is the contact email for scholarship queries?",
+    "answer": "I cannot find this information in the documents.",
+    "contexts": [
+      "semester.\nTo apply for a merit scholarship, students must submit Form S-1 along with their academic certificates to the scholarships office. The deadline for scholarship applications is the same as the admission deadline, i.e., August 15, 2024.\nNEED-BASED FINANCIAL AID\nStudents from low-income families can apply for the VU Need-Based Financial Aid program. The monthly household income must be below Rs. 40,000 to be eligible. Students must provide a family income certificate from a government-iss",
+      "Students who have represented their district, province, or country in any recognized sport may apply for the sports scholarship. This covers 30% of the semester fee. The student must remain active in sports activities during the program.\nSCHOLARSHIP RENEWAL\nScholarships are renewed each semester provided the student maintains a CGPA of at least 2.5 out of 4.0. Failure to maintain this CGPA results in cancellation of the scholarship. Students on scholarship must not have more than one F grade in ",
+      " a family income certificate from a government-issued authority. The financial aid covers up to 70% of the semester fee. A maximum of 500 seats are available for need-based aid per academic year.\nHAFIZ-E-QURAN SCHOLARSHIP\nStudents who are Hafiz-e-Quran (have memorized the Holy Quran) receive a 100% fee waiver for the entire degree program. They must submit an attested certificate from a recognized Islamic institution as proof.\nSPORTS SCHOLARSHIP\nStudents who have represented their district, prov"
+    ],
+    "ground_truth": "The contact email for scholarships is scholarships@vu.edu.pk"
+  },
+  {
+    "question": "When do classes begin for the 2024 admission cycle?",
+    "answer": "Classes begin: September 15, 2024.",
+    "contexts": [
+      " for all students. International students pay double the standard fee. Scholarships are available for students who score above 80% in Intermediate.\nIMPORTANT DATES\nAdmission applications open: July 1, 2024\nLast date for application: August 15, 2024\nMerit list announcement: August 25, 2024\nFee submission deadline: September 5, 2024\nClasses begin: September 15, 2024\nHOSTEL FACILITIES\nVU does not provide on-campus hostel facilities as it is a distance learning university. Students attend classes on",
+      "VIRTUAL UNIVERSITY OF PAKISTAN - UNDERGRADUATE ADMISSION GUIDE 2024\nELIGIBILITY CRITERIA\nTo apply for undergraduate programs at Virtual University of Pakistan, students must have completed their Intermediate (12th grade) or equivalent qualification with at least 45% marks. Students applying for BS Computer Science must have studied Mathematics at the intermediate level. Students applying for BS Business Administration need at least 50% marks in Intermediate. Students with a D-grade or below in a",
+      "semester.\nTo apply for a merit scholarship, students must submit Form S-1 along with their academic certificates to the scholarships office. The deadline for scholarship applications is the same as the admission deadline, i.e., August 15, 2024.\nNEED-BASED FINANCIAL AID\nStudents from low-income families can apply for the VU Need-Based Financial Aid program. The monthly household income must be below Rs. 40,000 to be eligible. Students must provide a family income certificate from a government-iss"
+    ],
+    "ground_truth": "Classes begin on September 15, 2024."
+  },
+  {
+    "question": "What percentage of fee waiver do students scoring 90% or above receive?",
+    "answer": "Students scoring 90% or above receive a 50% fee waiver.",
+    "contexts": [
+      "VIRTUAL UNIVERSITY OF PAKISTAN - SCHOLARSHIP AND FINANCIAL AID POLICY 2024\nMERIT SCHOLARSHIPS\nVU offers merit-based scholarships to deserving students. Students who have scored 80% or above in their Intermediate examination are eligible for a 25% fee waiver on their semester fee. Students scoring 90% or above receive a 50% fee waiver. The top 3 students in each program at the end of every academic year receive a full fee scholarship for the next semester.\nTo apply for a merit scholarship, studen",
+      " a family income certificate from a government-issued authority. The financial aid covers up to 70% of the semester fee. A maximum of 500 seats are available for need-based aid per academic year.\nHAFIZ-E-QURAN SCHOLARSHIP\nStudents who are Hafiz-e-Quran (have memorized the Holy Quran) receive a 100% fee waiver for the entire degree program. They must submit an attested certificate from a recognized Islamic institution as proof.\nSPORTS SCHOLARSHIP\nStudents who have represented their district, prov",
+      " must complete a Final Year Project in their 7th or 8th semester. The project is worth 6 credit hours and requires both a written report and a presentation.\nInternship Requirement: Students must complete a 6-week internship before graduating. The internship report must be submitted to the department.\nBS BUSINESS ADMINISTRATION (4-YEAR PROGRAM)\nTotal Credit Hours: 135\nMinimum Semesters: 8\nMaximum Duration: 6 years\nCore courses include: Principles of Management, Financial Accounting, Business Math"
+    ],
+    "ground_truth": "Students scoring 90% or above receive a 50% fee waiver on their semester fee."
+  },
+  {
+    "question": "What is the admission processing fee at VU?",
+    "answer": "The admission processing fee at VU is Rs. 1000 (non-refundable).",
+    "contexts": [
+      " Selection\nChoose up to 3 programs in order of preference. The selection is based on merit, and your seat is not guaranteed until confirmed by the admissions office.\nStep 3: Fee Submission\nPay the admission processing fee of Rs. 1000 (non-refundable) through any HBL branch or via online banking. Upload the fee receipt on the portal.\nStep 4: Document Verification\nSubmit original documents for physical verification at your nearest VU Regional Campus within 7 days of provisional admission. Required",
+      " for all students. International students pay double the standard fee. Scholarships are available for students who score above 80% in Intermediate.\nIMPORTANT DATES\nAdmission applications open: July 1, 2024\nLast date for application: August 15, 2024\nMerit list announcement: August 25, 2024\nFee submission deadline: September 5, 2024\nClasses begin: September 15, 2024\nHOSTEL FACILITIES\nVU does not provide on-campus hostel facilities as it is a distance learning university. Students attend classes on",
+      "semester.\nTo apply for a merit scholarship, students must submit Form S-1 along with their academic certificates to the scholarships office. The deadline for scholarship applications is the same as the admission deadline, i.e., August 15, 2024.\nNEED-BASED FINANCIAL AID\nStudents from low-income families can apply for the VU Need-Based Financial Aid program. The monthly household income must be below Rs. 40,000 to be eligible. Students must provide a family income certificate from a government-iss"
+    ],
+    "ground_truth": "The admission processing fee is Rs. 1000 and it is non-refundable."
+  },
+  {
+    "question": "What is the total credit hours and maximum duration for BS CS and what CGPA to graduate?",
+    "answer": "For BS Computer Science, the total credit hours are 130 and the maximum duration is 6 years (12 semesters). \n\nHowever, I cannot find the information about the CGPA required to graduate in the provided context.",
+    "contexts": [
+      " must complete a Final Year Project in their 7th or 8th semester. The project is worth 6 credit hours and requires both a written report and a presentation.\nInternship Requirement: Students must complete a 6-week internship before graduating. The internship report must be submitted to the department.\nBS BUSINESS ADMINISTRATION (4-YEAR PROGRAM)\nTotal Credit Hours: 135\nMinimum Semesters: 8\nMaximum Duration: 6 years\nCore courses include: Principles of Management, Financial Accounting, Business Math",
+      "of Management, Financial Accounting, Business Mathematics, Statistics, Marketing Management, Human Resource Management, Business Communication, Entrepreneurship, and Final Year Project.\nSpecializations available: Finance, Marketing, Human Resource Management. Students choose their specialization in the 5th semester.\nBS MATHEMATICS (4-YEAR PROGRAM)\nTotal Credit Hours: 125\nMinimum Semesters: 8\nCore courses include: Calculus, Linear Algebra, Differential Equations, Real Analysis, Complex Analysis, ",
+      "VIRTUAL UNIVERSITY OF PAKISTAN - PROGRAM DETAILS AND COURSE STRUCTURE 2024\nBS COMPUTER SCIENCE (4-YEAR PROGRAM)\nTotal Credit Hours: 130\nMinimum Semesters: 8\nMaximum Duration: 6 years (12 semesters)\nCore Courses include: Programming Fundamentals, Object Oriented Programming, Data Structures, Algorithms, Database Management Systems, Operating Systems, Computer Networks, Software Engineering, Artificial Intelligence, and Final Year Project.\nStudents must complete a Final Year Project in their 7th o"
+    ],
+    "ground_truth": "BS Computer Science requires 130 credit hours, maximum 6 years, minimum CGPA 2.0 to graduate."
+  },
+  {
+    "question": "What are the requirements for scholarship renewal at VU?",
+    "answer": "Scholarships are renewed each semester provided the student maintains a CGPA of at least 2.5 out of 4.0.",
+    "contexts": [
+      "Students who have represented their district, province, or country in any recognized sport may apply for the sports scholarship. This covers 30% of the semester fee. The student must remain active in sports activities during the program.\nSCHOLARSHIP RENEWAL\nScholarships are renewed each semester provided the student maintains a CGPA of at least 2.5 out of 4.0. Failure to maintain this CGPA results in cancellation of the scholarship. Students on scholarship must not have more than one F grade in ",
+      "VIRTUAL UNIVERSITY OF PAKISTAN - SCHOLARSHIP AND FINANCIAL AID POLICY 2024\nMERIT SCHOLARSHIPS\nVU offers merit-based scholarships to deserving students. Students who have scored 80% or above in their Intermediate examination are eligible for a 25% fee waiver on their semester fee. Students scoring 90% or above receive a 50% fee waiver. The top 3 students in each program at the end of every academic year receive a full fee scholarship for the next semester.\nTo apply for a merit scholarship, studen",
+      "emester ends. Students must have at least 75% attendance in online activities (quiz submissions, assignments, GDBs) to be eligible for the final exam. A student can repeat a failed course up to 2 times. After 2 failures, the student must meet with their academic advisor.\nTRANSCRIPT AND DEGREE\nProvisional transcripts are issued within 30 days of final exam results. Official degree certificates are issued within 6 months of program completion. Duplicate transcript fee: Rs. 500 per copy. Degree ver"
+    ],
+    "ground_truth": "Students must maintain CGPA 2.5 and not have more than one F grade per semester."
+  },
+  {
+    "question": "Does VU offer evening classes or weekend programs?",
+    "answer": "I cannot find this information in the documents.",
+    "contexts": [
+      " for all students. International students pay double the standard fee. Scholarships are available for students who score above 80% in Intermediate.\nIMPORTANT DATES\nAdmission applications open: July 1, 2024\nLast date for application: August 15, 2024\nMerit list announcement: August 25, 2024\nFee submission deadline: September 5, 2024\nClasses begin: September 15, 2024\nHOSTEL FACILITIES\nVU does not provide on-campus hostel facilities as it is a distance learning university. Students attend classes on",
+      "VIRTUAL UNIVERSITY OF PAKISTAN - SCHOLARSHIP AND FINANCIAL AID POLICY 2024\nMERIT SCHOLARSHIPS\nVU offers merit-based scholarships to deserving students. Students who have scored 80% or above in their Intermediate examination are eligible for a 25% fee waiver on their semester fee. Students scoring 90% or above receive a 50% fee waiver. The top 3 students in each program at the end of every academic year receive a full fee scholarship for the next semester.\nTo apply for a merit scholarship, studen",
+      "ce learning university. Students attend classes online from their homes.\nSTUDENT SUPPORT\nVU provides 24/7 online learning management system (LMS) access. Each student is assigned a dedicated advisor. Technical support is available Monday to Saturday, 9am to 6pm. Students can contact support@vu.edu.pk for any academic queries."
+    ],
+    "ground_truth": "This information is not available in the provided documents."
+  }
+]
